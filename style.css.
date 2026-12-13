@@ -1,0 +1,193 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.7;
+}
+
+h1, h2, h3, h4 {
+    color: #ffffff;
+}
+
+h2 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+section {
+    padding-top: 70px !important;
+    padding-bottom: 70px !important;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    background: #111827 !important;
+    border-bottom: 1px solid #263449;
+}
+
+.navbar-brand {
+    font-size: 25px;
+}
+
+.nav-link {
+    color: #cbd5e1 !important;
+    margin-left: 12px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #38bdf8 !important;
+}
+
+/* =========================
+   HERO
+========================= */
+
+#home {
+    padding-top: 130px !important;
+    padding-bottom: 130px !important;
+}
+
+#home h1 {
+    font-size: clamp(35px, 6vw, 60px);
+    font-weight: bold;
+}
+
+#home h1 span {
+    color: #38bdf8;
+}
+
+#home h3 {
+    color: #94a3b8;
+    margin: 20px 0;
+}
+
+#home p {
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn-primary {
+    background: #0284c7;
+    border-color: #0284c7;
+}
+
+.btn-primary:hover {
+    background: #0369a1;
+}
+
+.btn-outline-dark {
+    color: #e2e8f0;
+    border-color: #64748b;
+}
+
+.btn-outline-dark:hover {
+    background: #334155;
+    color: white;
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+#about p {
+    color: #94a3b8;
+    max-width: 800px;
+    font-size: 18px;
+}
+
+/* =========================
+   SKILLS
+========================= */
+
+#skills .card {
+    background: #1e293b;
+    color: #38bdf8;
+    border: 1px solid #334155;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#skills .card:hover {
+    transform: translateY(-7px);
+    border-color: #38bdf8;
+}
+
+/* =========================
+   PROJECTS
+========================= */
+
+#projects .card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    color: #cbd5e1;
+    transition: 0.3s;
+}
+
+#projects .card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+#projects .card p {
+    color: #94a3b8;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+#contact p {
+    color: #94a3b8;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #111827 !important;
+    border-top: 1px solid #263449;
+    color: #94a3b8;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    h2 {
+        font-size: 27px;
+    }
+
+    #home {
+        padding-top: 90px !important;
+        padding-bottom: 90px !important;
+    }
+
+    section {
+        padding-top: 45px !important;
+        padding-bottom: 45px !important;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+}
